@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss"></style>
+    <link
+      href="https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <main class="center-box h-screen backdrop-blur-[3px]">
+      <div class="container h-full relative flex flex-col">
+        <div
+          class="message-box flex-1 overflow-y-auto pt-15 pb-5 flex flex-col gap-1 items-end pr-2 ul-box"
+        ></div>
+        <div
+          class="h-[60px] bg-white absolute top-0 w-full flex items-center justify-between px-2"
+        >
+          <button class="text-[#27A2E1]">Back</button>
+          <div class="flex flex-col items-center">
+            <h2 class="font-bold">John Doe</h2>
+            <p class="text-gray-500 text-[12px] font-medium">
+              last seen 60 years ago
+            </p>
+          </div>
+          <img
+            src="./images/user.jpg"
+            alt="user__image"
+            width="40"
+            height="40"
+            class="rounded-full"
+          />
+        </div>
+
+        <form class="w-full h-[40px] px-2 relative bottom-4 ul-form">
+          <div
+            class="bg-white w-full h-full rounded-2xl flex items-center justify-between"
+          >
+            <input
+              name="content"
+              type="text"
+              class="w-[90%] px-4 outline-none"
+              placeholder="Write a message.."
+            />
+            <div class="flex gap-2 px-2 items-center">
+              <div class="clipper text-gray-500 text-[22px] mb-1.5">
+                <label class="cursor-pointer">
+                  <input type="file" class="hidden fileUpload" />
+                  <i class="bx bxs-paperclip"></i>
+                </label>
+              </div>
+              <button
+              class="text-gray-500 text-[22px] flex items-center cursor-pointer mic-button"
+            >
+              <i class="bx bx-microphone"></i>
+            </button>
+            <button
+              class="text-gray-500 text-[22px] flex items-center cursor-pointer camera-button"
+            >
+            <i class='bx  bx-camera'></i>
+            </button>
+                         
+            
+              <button
+                class="bg-[#27A2E1] rounded-full w-[30px] h-[30px] text-xl flex items-center justify-center cursor-pointer"
+              >
+                <i class="bx bxs-paper-plane mr-0.5" style="color: #ffffff"></i>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
